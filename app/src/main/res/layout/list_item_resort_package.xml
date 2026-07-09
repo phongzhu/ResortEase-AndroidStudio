@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- Resort Package Name -->
+        <TextView
+            android:id="@+id/packageName"
+            android:layout_width="wrap_content"
+            android:layout_marginLeft="30dp"
+            android:layout_height="wrap_content"
+            android:text="Package Name"
+            android:textColor="#0079c4"
+            android:layout_marginTop="20dp"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- Description -->
+        <TextView
+            android:id="@+id/description"
+            android:layout_marginLeft="30dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Description"
+            android:textSize="16sp"/>
+
+        <!-- House Type -->
+        <TextView
+            android:id="@+id/houseType"
+            android:layout_marginLeft="30dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="House Type"
+            android:textSize="16sp"/>
+
+        <!-- Max Occupancy -->
+        <TextView
+            android:id="@+id/maxOccupancy"
+            android:layout_marginLeft="30dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Max Occupancy"
+            android:textSize="16sp"/>
+
+        <!-- Price Per Night -->
+        <TextView
+            android:id="@+id/pricePerNight"
+            android:layout_marginLeft="30dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Price of Package"
+            android:textSize="16sp"/>
+
+        <TextView
+            android:id="@+id/timeDisplay"
+            android:layout_marginLeft="30dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Time Availability"
+            android:textSize="16sp"/>
+
+        <!-- Amenities -->
+        <TextView
+            android:id="@+id/amenities"
+            android:layout_marginLeft="30dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Amenities"
+            android:textSize="16sp"/>
+
+        <!-- Recreational Facilities -->
+        <TextView
+            android:id="@+id/recreationalFacilities"
+            android:layout_width="wrap_content"
+            android:layout_marginLeft="30dp"
+            android:layout_height="wrap_content"
+            android:text="Recreational Facilities"
+            android:textSize="16sp"/>
+
+        <!-- Bed Types -->
+        <TextView
+            android:id="@+id/bedTypes"
+            android:layout_width="wrap_content"
+            android:layout_marginLeft="30dp"
+            android:layout_height="wrap_content"
+            android:text="Bed Types"
+            android:textSize="16sp"/>
+
+
+        <!-- Book Button -->
+        <Button
+            android:id="@+id/bookButton"
+            android:layout_width="197dp"
+            android:layout_height="46dp"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="20dp"
+            android:background="@drawable/button"
+            android:textColor="#FFFFFF"
+            android:text="Book This Package"
+            android:layout_gravity="center"/>
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

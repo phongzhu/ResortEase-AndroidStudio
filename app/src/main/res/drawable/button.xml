@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Default State -->
+    <item android:state_pressed="false">
+        <layer-list>
+            <item>
+                <shape android:shape="rectangle">
+                    <solid android:color="#0079c4" />
+                    <corners android:radius="50dp" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+
+    <!-- Pressed State -->
+    <item android:state_pressed="true">
+        <layer-list>
+            <item>
+                <scale
+                    android:scaleWidth="1.1"
+                    android:scaleHeight="1.1"
+                    android:pivotX="50%"
+                    android:pivotY="50%">
+                    <shape android:shape="rectangle">
+                        <solid android:color="#ff5722" /> <!-- Change to a highlighted color -->
+                        <corners android:radius="25dp" />
+                    </shape>
+                </scale>
+            </item>
+        </layer-list>
+    </item>
+</selector>

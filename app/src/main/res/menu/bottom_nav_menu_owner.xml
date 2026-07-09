@@ -1,0 +1,19 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_homeowner"
+        android:icon="@drawable/home"
+        android:title="Home" />
+    <item
+        android:id="@+id/nav_manage_resort"
+        android:icon="@drawable/resort"
+        android:title="Edit Resort" />
+    <item
+        android:id="@+id/nav_manage_finances"
+        android:icon="@drawable/finance"
+        android:title="Edit Finance" />
+
+    <item
+        android:id="@+id/nav_accountowner"
+        android:icon="@drawable/account"
+        android:title="Account" />
+</menu>

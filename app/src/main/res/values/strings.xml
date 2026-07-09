@@ -1,0 +1,60 @@
+<resources>
+    <string name="app_name">ResortEase</string>
+    <string-array name="barangay">
+        <item>Bagong Nayon</item>
+        <item>Barangca</item>
+        <item>Calantipay</item>
+        <item>Catulinan</item>
+        <item>Concepcion</item>
+        <item>Hinukay</item>
+        <item>Makinabang</item>
+        <item>Matangtubig</item>
+        <item>Pagala</item>
+        <item>Paitan</item>
+        <item>Piel</item>
+        <item>Pinagbarilan</item>
+        <item>Poblacion</item>
+        <item>Sabang</item>
+        <item>San Jose</item>
+        <item>San Roque</item>
+        <item>Santa Barbara</item>
+        <item>Santo Cristo</item>
+        <item>Santo Niño</item>
+        <item>Subic</item>
+        <item>Sulivan</item>
+        <item>Tangos</item>
+        <item>Tarcan</item>
+        <item>Tiaong</item>
+        <item>Tibag</item>
+        <item>Tilapayong</item>
+        <item>Virgen Delas Flores</item>
+    </string-array>
+
+    <string-array name="report">
+        <item>      </item>
+        <item>Daily</item>
+        <item>Weekly</item>
+        <item>Monthly</item>
+        <item>Yearly</item>
+        <item>Custom</item>
+    </string-array>
+
+    <!-- House Type Options -->
+    <string-array name="house_type_options">
+        <item>Standard</item>
+        <item>Deluxe</item>
+        <item>Suite</item>
+        <item>Villa</item>
+        <item>Cabin</item>
+    </string-array>
+
+    <!-- Bed Type Options -->
+    <string-array name="bed_type_options">
+        <item>Single Bed</item>
+        <item>Double Bed</item>
+        <item>Queen Size</item>
+        <item>King Size</item>
+        <item>Bunk Bed</item>
+    </string-array>
+
+</resources>

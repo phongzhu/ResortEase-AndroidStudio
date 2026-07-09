@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/adminpage"
+    tools:context=".ViewResortCustomer">
+
+    <!-- Back Button -->
+    <ImageView
+        android:id="@+id/backbutton"
+        android:layout_width="59dp"
+        android:layout_height="37dp"
+        android:layout_marginTop="52dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/backbutton" />
+
+    <!-- Resort Name TextView -->
+    <TextView
+        android:id="@+id/resortName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="30dp"
+        android:layout_marginTop="80dp"
+        android:text="Resort Name"
+        android:textSize="10sp"
+        android:textColor="#0079c4"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+
+    <!-- Barangay TextView -->
+
+    <ImageView
+        android:id="@+id/attach"
+        android:layout_width="62dp"
+        android:layout_height="66dp"
+        android:layout_gravity="center"
+        android:layout_marginStart="272dp"
+        android:layout_marginTop="68dp"
+        android:src="@drawable/resortimages"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/barangay"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="30dp"
+        android:text="Barangay"
+        android:textSize="10sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/resortName" />
+
+    <!-- Address Details TextView -->
+    <TextView
+        android:id="@+id/addressDetails"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Address Details"
+        android:textSize="10sp"
+        app:layout_constraintTop_toBottomOf="@id/barangay"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginStart="30dp" />
+
+    <!-- Resort Package ListView inside a CardView -->
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="450dp"
+        android:layout_marginTop="15dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/addressDetails"
+        app:cardCornerRadius="8dp"
+        app:cardElevation="4dp">
+
+        <ListView
+            android:id="@+id/resortPackageList"
+            android:layout_width="match_parent"
+            android:layout_height="400dp" />
+    </androidx.cardview.widget.CardView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
