@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "748433889296",
+    "project_id": "resortease-d2090",
+    "storage_bucket": "resortease-d2090.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:748433889296:android:d02d5eb87920ecc2029295",
+        "android_client_info": {
+          "package_name": "com.example.resortease"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAot0CTtetaUG8jKrfD1xaKIaEYDsrBNpM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

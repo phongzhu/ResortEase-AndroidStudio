@@ -1,0 +1,382 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/adminpage"
+    tools:context=".PackageDetailsActivity">
+
+
+    <!-- Title -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="52dp"
+        android:fillViewport="true"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <!-- Basic Information Section -->
+            <ImageView
+                android:id="@+id/backbutton"
+                android:layout_width="43dp"
+                android:layout_height="43dp"
+                app:srcCompat="@drawable/backbutton" />
+
+            <TextView
+                android:id="@+id/sampleText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="Basic Information"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/sampleText2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="Enter Package Name"
+                android:textSize="15sp" />
+
+            <EditText
+                android:id="@+id/PackageName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/userinput"
+                android:padding="8dp"
+                android:textSize="14sp" />
+
+            <TextView
+                android:id="@+id/sampleText3"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="Enter Package Description"
+                android:textSize="15sp" />
+
+            <EditText
+                android:id="@+id/Description"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/userinput"
+                android:padding="8dp"
+                android:textSize="14sp" />
+
+            <!-- Pricing and Availability Section -->
+            <TextView
+                android:id="@+id/sampleTex"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="Pricing and Availability"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/sampleTex2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="Enter Price"
+                android:textSize="15sp" />
+
+            <EditText
+                android:id="@+id/PricePerNight"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/userinput"
+                android:padding="8dp"
+                android:textSize="14sp" />
+
+            <TextView
+                android:id="@+id/timeDisplay"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Set Time Availability"
+                android:padding="8dp"
+                android:textSize="14sp" />
+            <Button
+                android:id="@+id/setTime"
+                android:layout_width="159dp"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginTop="16dp"
+                android:background="@drawable/button2"
+                android:text="Set Time Availability"
+                android:textColor="#0079c4"
+                android:textSize="12sp" />
+
+            <!-- Additions Section -->
+            <TextView
+                android:id="@+id/sampleText4"
+                android:layout_width="174dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="Additions"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+
+
+            <!-- House Type and Bed Type Spinners -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:padding="16dp">
+
+                <TextView
+                    android:id="@+id/sampleText6"
+                    android:layout_width="159dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:text="Enter House Type"
+                    android:textSize="15sp" />
+
+                <Spinner
+                    android:id="@+id/houseTypeSpinner"
+                    android:layout_width="match_parent"
+                    android:layout_height="38dp"
+                    android:layout_marginTop="8dp"
+                    android:background="@drawable/userinput"
+                    android:entries="@array/house_type_options" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:padding="16dp">
+
+                <TextView
+                    android:id="@+id/sampleText7"
+                    android:layout_width="159dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="13dp"
+                    android:text="Enter Type Of Bed"
+                    android:textSize="15sp" />
+
+                <Spinner
+                    android:id="@+id/bedTypeSpinner"
+                    android:layout_width="match_parent"
+                    android:layout_height="38dp"
+                    android:layout_marginTop="8dp"
+                    android:background="@drawable/userinput"
+                    android:entries="@array/bed_type_options" />
+            </LinearLayout>
+
+            <Button
+                android:id="@+id/addMoreBedButton"
+                android:layout_width="159dp"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginTop="16dp"
+                android:background="@drawable/button2"
+                android:text="Add More Bed"
+                android:textColor="#0079c4"
+                android:textSize="12sp" />
+
+            <LinearLayout
+                android:id="@+id/bedContainer"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="8dp" />
+
+            <TextView
+                android:id="@+id/bedCountText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:padding="8dp"
+                android:text="Total Beds: 0"
+                android:textSize="16sp" />
+
+            <!-- Accommodation Details Section -->
+            <TextView
+                android:id="@+id/sampleText8"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="Accommodation Details"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/sampleText9"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="Max Occupancy"
+                android:textSize="15sp" />
+
+            <EditText
+                android:id="@+id/maxOccupancy"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/userinput"
+                android:padding="8dp"
+                android:textSize="14sp" />
+
+            <TextView
+                android:id="@+id/sampleText10"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="Amenities Included"
+                android:textSize="15sp" />
+
+            <!-- Amenities Checklist -->
+            <CheckBox
+                android:id="@+id/airConditionedRooms"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Air-conditioned rooms"
+                android:textSize="14sp" />
+
+            <CheckBox
+                android:id="@+id/privateBalcony"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Private balcony/patio"
+                android:textSize="14sp" />
+
+            <CheckBox
+                android:id="@+id/miniFridge"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Mini fridge/bar"
+                android:textSize="14sp" />
+            <CheckBox
+                android:id="@+id/grilling"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Grilling Station"
+                android:textSize="14sp" />
+            <CheckBox
+                android:id="@+id/smartTV"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Smart TV with streaming services"
+                android:textSize="14sp" />
+
+            <CheckBox
+                android:id="@+id/wifi"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Free Wi-Fi"
+                android:textSize="14sp" />
+
+            <CheckBox
+                android:id="@+id/coffeeMaker"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Coffee maker"
+                android:textSize="14sp" />
+
+            <CheckBox
+                android:id="@+id/roomService"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="24/7 room service"
+                android:textSize="14sp" />
+
+            <CheckBox
+                android:id="@+id/parking"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Free parking"
+                android:textSize="14sp" />
+
+            <CheckBox
+                android:id="@+id/petFriendly"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Pet-friendly"
+                android:textSize="14sp" />
+
+            <TextView
+                android:id="@+id/sampleText11"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="Recreational and Wellness Facilities"
+                android:textSize="15sp" />
+
+            <!-- Recreational and Wellness Facilities -->
+            <CheckBox
+                android:id="@+id/jacuzziHotTub"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Jacuzzi/hot tub"
+                android:textSize="14sp" />
+
+            <CheckBox
+                android:id="@+id/gameRoom"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Game room (billiards, arcade, board games)"
+                android:textSize="14sp" />
+
+
+            <CheckBox
+                android:id="@+id/fitnessCenter"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Fitness center"
+                android:textSize="14sp" />
+
+            <CheckBox
+                android:id="@+id/karaokeRoom"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Karaoke room"
+                android:textSize="14sp" />
+
+
+            <CheckBox
+                android:id="@+id/indoorPool"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Indoor pool"
+                android:textSize="14sp" />
+
+            <CheckBox
+                android:id="@+id/outdoorActivities"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Outdoor activities (hiking, cycling, etc.)"
+                android:textSize="14sp" />
+
+            <!-- Add Package Button -->
+
+            <Button
+                android:id="@+id/updateButton"
+                android:layout_width="151dp"
+                android:layout_height="42dp"
+                android:layout_marginTop="20dp"
+                android:background="@drawable/button2"
+                android:text="Update Package"
+                android:textColor="#0079c4"
+                android:textSize="14sp"
+                android:layout_gravity="center"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/outdoorActivities" />
+        </LinearLayout>
+
+    </ScrollView>
+    <!-- Update Button -->
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

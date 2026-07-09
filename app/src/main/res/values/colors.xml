@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="blue">#0079c4</color>
+    <color name="nav_bg_color">#ffffff</color>
+    <color name="nav_icon_color">#0079c4</color>
+    <color name="nav_text_color">#0079c4</color>
+
+</resources>
